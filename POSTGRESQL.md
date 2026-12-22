@@ -24,11 +24,11 @@
 
 ## Интеграционный тест
 
-В активном окружении после установки драйвера выполните на macOS/Linux
+В активном окружении после установки драйвера выполните на macOS
 
     RUN_PG_TESTS=1 python -m unittest -v tests.test_catalog.PostgresTests
 
-В PowerShell
+На Wundows
 
     $env:RUN_PG_TESTS="1"
     python -m unittest -v tests.test_catalog.PostgresTests
