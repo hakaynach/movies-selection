@@ -31,7 +31,7 @@ Windows
     python -m pip install -r requirements.txt
     python main.py
 
-При запуске введите пароль роли PostgreSQL. Символы пароля не отображаются.
+При запуске введите пароль PostgreSQL. Символы пароля не отображаются.
 
 ## Технологии и модули
 - Python 3.10+
