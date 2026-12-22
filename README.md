@@ -1,6 +1,6 @@
 # Каталог фильмов и система личных оценок
 
-Индивидуальный проект № 5, третий семестр. [Репозиторий проекта](https://github.com/hakaynach/movies-selection) · [Презентация](https://chatgpt.com/space/page_871b159ecda08191adc2ed5da207f217)
+Индивидуальный проект № 5, третий семестр. 
 
 Программа хранит личную коллекцию в PostgreSQL. В ней можно вести список планов, отмечать просмотр, ставить оценки от 1 до 10 и оставлять заметки до 300 символов.
 
@@ -15,7 +15,7 @@ macOS или Linux
     python -m pip install -r requirements.txt
     python main.py
 
-Windows PowerShell
+Windows 
 
     py -m venv .venv
     .venv\Scripts\Activate.ps1
@@ -40,4 +40,4 @@ Windows PowerShell
 
     python -m unittest -v
 
-Семь тестов не требуют подключения. Восьмой проверяет PostgreSQL отдельно, см. POSTGRESQL.md. [Сценарий защиты и журнал](DEFENSE.md).
+Семь тестов не требуют подключения. Восьмой проверяет PostgreSQL отдельно, см. POSTGRESQL.md. [Сценарий защиты и журнал]
