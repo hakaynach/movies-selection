@@ -1,0 +1,8 @@
+[
+  {"title":"Интерстеллар","year":2014,"genre":"Фантастика","director":"Кристофер Нолан","watched":true,"rating":9,"note":"Запомнилась музыка."},
+  {"title":"Прибытие","year":2016,"genre":"Фантастика","director":"Дени Вильнёв","watched":true,"rating":8},
+  {"title":"Дюна","year":2021,"genre":"Фантастика","director":"Дени Вильнёв"},
+  {"title":"Одержимость","year":2014,"genre":"Драма","director":"Дэмьен Шазелл","watched":true,"rating":10},
+  {"title":"Патерсон","year":2016,"genre":"Драма","director":"Джим Джармуш","watched":true},
+  {"title":"Отель «Гранд Будапешт»","year":2014,"genre":"Комедия","director":"Уэс Андерсон","watched":true,"rating":9}
+]
