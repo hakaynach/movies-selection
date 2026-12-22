@@ -17,12 +17,21 @@
 
 Установите Python 3.10–3.13 и PostgreSQL. По [инструкции](POSTGRESQL.md) создайте базу movies_selection. Откройте терминал в каталоге с main.py. Виртуальное окружение создаётся на каждом компьютере заново.
 
-macOS или Linux
+macOS
 
-    cd ~/Downloads/movies-selection
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python main.py
+    python3 -m venv .venv
+    source .venv/bin/activate
+    python -m pip install -r requirements.txt
+    python main.py
+
+Windows
+
+    py -m venv .venv
+    .venv\Scripts\Activate.ps1
+    python -m pip install -r requirements.txt
+    python main.py
+
+При запуске введите пароль роли PostgreSQL. Символы пароля не отображаются.
 
 ## Технологии и модули
 - Python 3.10+
