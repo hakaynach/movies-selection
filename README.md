@@ -40,6 +40,7 @@ Windows
 
 ## Структура репозитория
 
+```text
 movies-selection/
 ├── main.py                 # Точка входа в приложение
 ├── schema.sql              # SQL-схема базы данных PostgreSQL
@@ -66,3 +67,4 @@ movies-selection/
 └── tests/                  # Автоматические тесты
     ├── __init__.py         # Инициализация пакета тестов
     └── test_catalog.py     # Модульные и интеграционные тесты
+```
