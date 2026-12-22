@@ -19,19 +19,10 @@
 
 macOS или Linux
 
-    python3 -m venv .venv
-    source .venv/bin/activate
-    python -m pip install -r requirements.txt
-    python main.py
-
-Windows 
-
-    py -m venv .venv
-    .venv\Scripts\Activate.ps1
-    python -m pip install -r requirements.txt
-    python main.py
-
-Если PowerShell блокирует активацию, используйте .venv\Scripts\python.exe вместо python в последних двух командах. При запуске введите пароль роли PostgreSQL. Символы пароля не отображаются.
+    cd ~/Downloads/movies-selection
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python main.py
 
 ## Технологии и модули
 - Python 3.10+
